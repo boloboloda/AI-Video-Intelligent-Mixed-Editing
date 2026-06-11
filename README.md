@@ -4,16 +4,7 @@
 
 ## Demo
 
-🎬 **完整录屏：[docs/demo.mp4](docs/demo.mp4)**（1 分 47 秒：上传 → AI 切分 → 三模板生成 → 预览/下载）
-
-<!-- 提示：推送 GitHub 后，可在网页端编辑 README 时把 demo.mp4 拖进编辑器，
-     会生成可内嵌播放的 user-attachments 链接，替换上面这行观感更佳。 -->
-
-| 上传 → AI 自动切分（8 个语义片段） | 片段卡片：角色 / 评分 / 标签 / 预览 |
-|---|---|
-| ![四步流总览](docs/images/demo-overview.jpg) | ![语义分片卡片](docs/images/demo-segments.jpg) |
-| **三个模板各生成一条 9:16 成片** | **成片播放：竖屏裁切 + 烧入文案** |
-| ![三条结果](docs/images/demo-results.jpg) | ![成片播放](docs/images/demo-playback.jpg) |
+🎬 **[▶ 点击观看完整演示录屏（1 分 47 秒）](https://raw.githubusercontent.com/boloboloda/AI-Video-Intelligent-Mixed-Editing/main/docs/demo.mp4)** — 上传 → AI 理解切分 → 三模板生成 → 预览/下载
 
 ## 启动方式
 
