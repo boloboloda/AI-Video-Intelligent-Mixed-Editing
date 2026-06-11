@@ -4,6 +4,9 @@
 
 ## Demo
 
+https://github.com/user-attachments/assets/6ea0b92a-8680-431e-adf2-a822d457f65c
+
+
 🎬 **[▶ 点击观看完整演示录屏（1 分 47 秒）](https://raw.githubusercontent.com/boloboloda/AI-Video-Intelligent-Mixed-Editing/main/docs/demo.mp4)** — 上传 → AI 理解切分 → 三模板生成 → 预览/下载
 
 ## 启动方式
