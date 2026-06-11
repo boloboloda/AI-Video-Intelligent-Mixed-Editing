@@ -6,9 +6,6 @@
 
 https://github.com/user-attachments/assets/6ea0b92a-8680-431e-adf2-a822d457f65c
 
-
-🎬 **[▶ 点击观看完整演示录屏（1 分 47 秒）](https://raw.githubusercontent.com/boloboloda/AI-Video-Intelligent-Mixed-Editing/main/docs/demo.mp4)** — 上传 → AI 理解切分 → 三模板生成 → 预览/下载
-
 ## 启动方式
 
 零配置启动（ffmpeg / ffprobe 二进制随 npm 依赖自动安装，无需本机安装任何系统依赖）：
@@ -30,13 +27,13 @@ cp .env.example .env.local   # 填入 DASHSCOPE_API_KEY
 
 ## 技术栈
 
-| 层 | 选型 |
-|---|---|
-| 框架 | Next.js 16 (App Router) + React 19 + TypeScript |
-| 视频处理 | ffmpeg-static / ffprobe-static（零系统依赖） |
-| AI | Qwen3.7-Plus（DashScope OpenAI 兼容模式，`openai` SDK），可选 |
-| UI | Tailwind CSS 4 + shadcn/ui 深色主题 + dnd-kit 拖拽排序 |
-| 测试 | vitest（40+ 纯逻辑用例）+ smoke 脚本（真实视频链路） |
+| 层       | 选型                                                          |
+| -------- | ------------------------------------------------------------- |
+| 框架     | Next.js 16 (App Router) + React 19 + TypeScript               |
+| 视频处理 | ffmpeg-static / ffprobe-static（零系统依赖）                  |
+| AI       | Qwen3.7-Plus（DashScope OpenAI 兼容模式，`openai` SDK），可选 |
+| UI       | Tailwind CSS 4 + shadcn/ui 深色主题 + dnd-kit 拖拽排序        |
+| 测试     | vitest（40+ 纯逻辑用例）+ smoke 脚本（真实视频链路）          |
 
 ## 实现思路
 
